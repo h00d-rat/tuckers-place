@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site';
+---
+
+<BaseLayout title={`404 — ${SITE.siteName}`} description="Page not found">
+  <section class="hero" style="padding: 3rem 0;">
+    <div class="status-pill">
+      <span>HTTP 404</span>
+    </div>
+    <h1>Page not found</h1>
+    <p class="hero-intro">
+      The route you requested doesn’t exist on <code>tuckers.place</code>.
+    </p>
+    <div class="link-row">
+      <a class="btn btn-primary" href="/">Return home</a>
+      <a class="btn" href="/homelab/">View Home Lab</a>
+    </div>
+  </section>
+</BaseLayout>

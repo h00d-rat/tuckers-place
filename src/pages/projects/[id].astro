@@ -1,0 +1,79 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE } from '../../data/site';
+
+export async function getStaticPaths() {
+  const projects = await getCollection('projects');
+  return projects.map((project) => ({
+    params: { id: project.id },
+    props: { project },
+  }));
+}
+
+const { project } = Astro.props;
+const { Content } = await render(project);
+
+function statusBadgeClass(status: string): string {
+  if (status === 'Live') return 'badge badge-live';
+  if (status === 'Active') return 'badge badge-active';
+  return 'badge badge-staged';
+}
+---
+
+<BaseLayout
+  title={`${project.data.title} — ${SITE.siteName}`}
+  description={project.data.summary}
+  currentPath={`/projects/${project.id}/`}
+>
+  <a class="back-link" href="/#projects">← Back to projects</a>
+
+  <article>
+    <header class="article-header">
+      <div class="project-meta">
+        <span class="badge badge-category">{project.data.category}</span>
+        <span class={statusBadgeClass(project.data.status)}>{project.data.status}</span>
+        <span class="project-date">{project.data.date}</span>
+      </div>
+
+      <h1>{project.data.title}</h1>
+      <p class="article-subtitle">{project.data.subtitle}</p>
+
+      <div class="tag-list">
+        {project.data.stack.map((tech) => (
+          <span class="tag">{tech}</span>
+        ))}
+      </div>
+
+      {(project.data.repoUrl || project.data.liveUrl) && (
+        <div class="link-row" style="margin-top: 1rem;">
+          {project.data.repoUrl && (
+            <a class="btn" href={project.data.repoUrl} target="_blank" rel="noopener noreferrer">
+              Source Repo ↗
+            </a>
+          )}
+          {project.data.liveUrl && (
+            <a class="btn" href={project.data.liveUrl} target="_blank" rel="noopener noreferrer">
+              Live Demo ↗
+            </a>
+          )}
+        </div>
+      )}
+    </header>
+
+    <div class="metrics-grid" aria-label="Key project metrics">
+      {
+        project.data.metrics.map((metric) => (
+          <div class="metric-box">
+            <div class="metric-value">{metric.value}</div>
+            <div class="metric-label">{metric.label}</div>
+          </div>
+        ))
+      }
+    </div>
+
+    <div class="prose">
+      <Content />
+    </div>
+  </article>
+</BaseLayout>

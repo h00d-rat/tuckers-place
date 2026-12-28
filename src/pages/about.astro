@@ -1,0 +1,42 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site';
+---
+
+<BaseLayout
+  title={`About — ${SITE.siteName}`}
+  description={`About ${SITE.name} — targeting Junior Network Engineering, Cybersecurity, and Junior AI roles.`}
+  currentPath="/about/"
+>
+  <a class="back-link" href="/">← Back to home</a>
+
+  <header class="article-header">
+    <h1>About</h1>
+    <p class="article-subtitle">
+      Hands-on builder focused on network infrastructure, practical security hardening, and Python/AI automation.
+    </p>
+  </header>
+
+  <div class="prose" style="margin-top: 1.75rem;">
+    <p>
+      I’m <strong>{SITE.name}</strong>, based in {SITE.location}. I learn best by designing, breaking, and hardening real systems—whether that means isolating a LUKS-encrypted Proxmox VM behind Tailscale ACLs, writing parallel Python filesystem auditors to guarantee zero-conflict NAS migrations, or building deterministic offline audit pipelines.
+    </p>
+
+    <h2>Roles I’m Targeting</h2>
+    <ul>
+      <li><strong>Junior Network Engineer:</strong> Routing/switching fundamentals, private overlay networks (WireGuard/Tailscale), DNS/TLS, firewall policy design, virtualization, and infrastructure monitoring.</li>
+      <li><strong>Junior Cybersecurity / SOC / Infrastructure Security:</strong> Least-privilege system design, host &amp; container hardening, disk/backup encryption, immutable recovery workflows, and security documentation.</li>
+      <li><strong>Junior AI / Automation Engineer:</strong> Python data pipelines, AI-assisted document extraction paired with deterministic verification, developer tooling, and workflow automation.</li>
+    </ul>
+
+    <h2>How This Site Works</h2>
+    <p>
+      This portfolio is intentionally minimalist: written in <strong>Astro + Markdown</strong>, shipping zero framework JavaScript to the browser, and deployed directly from GitHub to <strong>Cloudflare Workers Static Assets</strong> on <code>tuckers.place</code>.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      The best way to reach me is via email at <a href={`mailto:${SITE.links.email}`}>{SITE.links.email}</a> or on <a href={SITE.links.github} target="_blank" rel="noopener noreferrer">GitHub</a>.
+    </p>
+  </div>
+</BaseLayout>

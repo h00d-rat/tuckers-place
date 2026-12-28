@@ -1,0 +1,95 @@
+---
+---
+
+<div class="diagram-frame">
+  <svg
+    viewBox="0 0 760 286"
+    width="100%"
+    role="img"
+    aria-label="Home Lab Zero-Trust Network, Compute, Storage, and 3-2-1 Backup Topology"
+    style="display:block; max-width:760px; margin:0 auto;"
+  >
+    <defs>
+      <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="var(--accent)" />
+      </marker>
+      <marker id="arrow-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="var(--muted)" />
+      </marker>
+    </defs>
+
+    <!-- Private Overlay Zone -->
+    <rect x="8" y="10" width="744" height="266" rx="12" fill="var(--surface-subtle)" stroke="var(--border)" stroke-dasharray="5 5" />
+    <text x="24" y="32" font-family="var(--font-mono)" font-size="10.5" fill="var(--muted)" font-weight="600">
+      PRIVATE OVERLAY &amp; HOME LAB BOUNDARY · 0 PUBLIC PORTS EXPOSED
+    </text>
+
+    <!-- Node 1: Clients -->
+    <rect x="24" y="54" width="152" height="106" rx="8" fill="var(--surface)" stroke="var(--border-strong)" />
+    <text x="38" y="77" font-family="var(--font-mono)" font-size="10" fill="var(--accent)" font-weight="600">CLIENT ENDPOINTS</text>
+    <text x="38" y="98" font-family="var(--font-sans)" font-size="13" fill="var(--ink)" font-weight="600">macOS / iOS</text>
+    <text x="38" y="117" font-family="var(--font-sans)" font-size="11" fill="var(--muted)">Tailscale WireGuard</text>
+    <text x="38" y="133" font-family="var(--font-sans)" font-size="11" fill="var(--muted)">Synology Drive · Swift</text>
+    <text x="38" y="149" font-family="var(--font-sans)" font-size="11" fill="var(--muted)">TOTP MFA Enforced</text>
+
+    <!-- Arrow 1 -> 2 -->
+    <line x1="176" y1="107" x2="218" y2="107" stroke="var(--accent)" stroke-width="1.6" marker-end="url(#arrow)" />
+    <text x="197" y="96" text-anchor="middle" font-family="var(--font-mono)" font-size="9" fill="var(--accent)">TLS 443</text>
+    <text x="197" y="122" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" fill="var(--muted)">ACLs</text>
+
+    <!-- Node 2: Proxmox -->
+    <rect x="222" y="54" width="214" height="106" rx="8" fill="var(--surface)" stroke="var(--accent-border)" stroke-width="1.4" />
+    <text x="236" y="77" font-family="var(--font-mono)" font-size="10" fill="var(--accent)" font-weight="600">COMPUTE · PROXMOX VE</text>
+    <text x="236" y="98" font-family="var(--font-sans)" font-size="13" fill="var(--ink)" font-weight="600">Intel N150 · 16 GB · NVMe</text>
+    <text x="236" y="117" font-family="var(--font-sans)" font-size="11" fill="var(--muted)">KVM VM (LUKS FDE) + LXCs</text>
+    <text x="236" y="133" font-family="var(--font-sans)" font-size="11" fill="var(--muted)">127.0.0.1 Bind · UFW DROP</text>
+    <text x="236" y="149" font-family="var(--font-sans)" font-size="11" fill="var(--muted)">Hardened Docker + systemd</text>
+
+    <!-- Arrow 2 -> 3 -->
+    <line x1="436" y1="107" x2="482" y2="107" stroke="var(--accent)" stroke-width="1.6" marker-end="url(#arrow)" />
+    <text x="459" y="94" text-anchor="middle" font-family="var(--font-mono)" font-size="9" fill="var(--accent)">Restic</text>
+    <text x="459" y="122" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" fill="var(--muted)">SFTP</text>
+
+    <!-- Node 3: Synology NAS -->
+    <rect x="486" y="54" width="248" height="106" rx="8" fill="var(--surface)" stroke="var(--border-strong)" />
+    <text x="500" y="77" font-family="var(--font-mono)" font-size="10" fill="var(--accent)" font-weight="600">CENTRAL HUB · SYNOLOGY DS1522+</text>
+    <text x="500" y="98" font-family="var(--font-sans)" font-size="13" fill="var(--ink)" font-weight="600">DSM 7.4 · Btrfs · 10GbE</text>
+    <text x="500" y="117" font-family="var(--font-sans)" font-size="11" fill="var(--muted)">Daily WORM Immutable Snapshots</text>
+    <text x="500" y="133" font-family="var(--font-sans)" font-size="11" fill="var(--muted)">Least-Privilege SFTP-Only User</text>
+    <text x="500" y="149" font-family="var(--font-sans)" font-size="11" fill="var(--muted)">QuickConnect Disabled</text>
+
+    <!-- Bottom Row: Sync & 3-2-1 Offsite -->
+    <!-- Line Clients -> Working Drive -->
+    <line x1="100" y1="160" x2="100" y2="196" stroke="var(--muted)" stroke-width="1.4" marker-end="url(#arrow-muted)" marker-start="url(#arrow-muted)" />
+
+    <!-- Node 4: Working APFS Drive -->
+    <rect x="24" y="200" width="210" height="60" rx="8" fill="var(--surface)" stroke="var(--border)" />
+    <text x="38" y="220" font-family="var(--font-mono)" font-size="9.5" fill="var(--muted)" font-weight="600">PORTABLE TIER · APFS USB</text>
+    <text x="38" y="238" font-family="var(--font-sans)" font-size="12" fill="var(--ink)" font-weight="600">Working Drive ↔ Hub Sync</text>
+    <text x="38" y="252" font-family="var(--font-sans)" font-size="10.5" fill="var(--muted)">FreeFileSync Versioning + CCC</text>
+
+    <!-- Arrow Working -> Offsite -->
+    <line x1="234" y1="230" x2="294" y2="230" stroke="var(--accent)" stroke-width="1.6" marker-end="url(#arrow)" />
+    <text x="264" y="220" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" fill="var(--accent)">1-Way</text>
+    <text x="264" y="244" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" fill="var(--muted)">8 Gates</text>
+
+    <!-- Node 5: Air-Gapped Cold Storage -->
+    <rect x="298" y="200" width="212" height="60" rx="8" fill="var(--surface)" stroke="var(--border)" />
+    <text x="312" y="220" font-family="var(--font-mono)" font-size="9.5" fill="var(--accent)" font-weight="600">3-2-1 COLD STORAGE · 4 TB</text>
+    <text x="312" y="238" font-family="var(--font-sans)" font-size="12" fill="var(--ink)" font-weight="600">Air-Gapped Offsite Drive</text>
+    <text x="312" y="252" font-family="var(--font-sans)" font-size="10.5" fill="var(--muted)">SwiftUI + Python rsync App</text>
+
+    <!-- Arrow NAS -> Offsite Cloud -->
+    <line x1="610" y1="160" x2="610" y2="196" stroke="var(--accent)" stroke-width="1.6" marker-end="url(#arrow)" />
+    <text x="665" y="182" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" fill="var(--muted)">Encrypted Hyper Backup</text>
+
+    <!-- Node 6: Offsite Cloud -->
+    <rect x="536" y="200" width="198" height="60" rx="8" fill="var(--surface)" stroke="var(--border)" />
+    <text x="550" y="220" font-family="var(--font-mono)" font-size="9.5" fill="var(--muted)" font-weight="600">3-2-1 OFFSITE CLOUD</text>
+    <text x="550" y="238" font-family="var(--font-sans)" font-size="12" fill="var(--ink)" font-weight="600">Encrypted Object Vault</text>
+    <text x="550" y="252" font-family="var(--font-sans)" font-size="10.5" fill="var(--muted)">Client-side AES-256</text>
+  </svg>
+  <p class="diagram-caption">
+    High-level home lab topology: compute stays isolated on encrypted local NVMe, storage is protected by WORM immutable snapshots, and offsite resilience combines air-gapped hardware with encrypted cloud replication.
+  </p>
+</div>

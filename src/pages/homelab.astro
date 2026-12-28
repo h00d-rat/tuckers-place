@@ -1,0 +1,97 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HomeLabDiagram from '../components/HomeLabDiagram.astro';
+import { LAB_NODES, SITE } from '../data/site';
+
+const principles = [
+  {
+    title: 'Zero Public Attack Surface',
+    body: 'No router port forwarding, no public management consoles, and no vendor relays (QuickConnect disabled). Remote access flows strictly through Tailscale WireGuard with tag-based ACLs and automatic TLS.',
+  },
+  {
+    title: 'Separation of Compute & Backups',
+    body: 'Sensitive workloads run inside dedicated LUKS-encrypted KVM virtual machines on local NVMe rather than over NFS/SMB mounts, while the NAS remains a push-only, least-privilege backup target.',
+  },
+  {
+    title: 'Immutability & 3-2-1 Resilience',
+    body: 'Daily Btrfs WORM Immutable Snapshots protect backup history even if a compute node is compromised, complemented by client-side AES-256 cloud replication and an air-gapped 4 TB physical safe drive.',
+  },
+  {
+    title: 'Tested Recovery Over Assumptions',
+    body: 'Sync workflows are validated with read-only audit scripts and dry runs; backup pipelines include automated non-destructive restore drills verifying manifests, files, and database dumps.',
+  },
+];
+---
+
+<BaseLayout
+  title={`Home Lab — ${SITE.siteName}`}
+  description="Home lab architecture, virtualization, zero-trust private networking, and 3-2-1 backup design."
+  currentPath="/homelab/"
+>
+  <a class="back-link" href="/">← Back to home</a>
+
+  <header class="article-header">
+    <div class="project-meta">
+      <span class="badge badge-category">Infrastructure &amp; Security</span>
+    </div>
+    <h1>Home Lab Architecture</h1>
+    <p class="article-subtitle">
+      A compact, production-minded lab built to practice network segmentation, virtualization hardening, private overlay networking, and verifiable 3-2-1 disaster recovery.
+    </p>
+  </header>
+
+  <section class="section" style="margin-top: 2rem;" aria-labelledby="topology-heading">
+    <div class="section-header">
+      <h2 id="topology-heading" class="section-title">Network &amp; Data Flow</h2>
+    </div>
+    <HomeLabDiagram />
+  </section>
+
+  <section class="section" aria-labelledby="hardware-heading">
+    <div class="section-header">
+      <h2 id="hardware-heading" class="section-title">Nodes &amp; Security Controls</h2>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Node / Tier</th>
+            <th>Platform</th>
+            <th>Role</th>
+            <th>Controls</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            LAB_NODES.map((node) => (
+              <tr>
+                <td><strong>{node.name}</strong></td>
+                <td>{node.hardware}</td>
+                <td>{node.role}</td>
+                <td>{node.controls}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="principles-heading">
+    <div class="section-header">
+      <h2 id="principles-heading" class="section-title">Operating Principles</h2>
+    </div>
+
+    <div class="principles-grid">
+      {
+        principles.map((p) => (
+          <div class="principle-card">
+            <h3>{p.title}</h3>
+            <p>{p.body}</p>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+</BaseLayout>

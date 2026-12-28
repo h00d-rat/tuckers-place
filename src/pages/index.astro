@@ -1,0 +1,154 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HomeLabDiagram from '../components/HomeLabDiagram.astro';
+import { FOCUS_AREAS, SITE } from '../data/site';
+
+const projects = (await getCollection('projects')).sort(
+  (a, b) => a.data.order - b.data.order
+);
+
+const categories = ['All', 'Cybersecurity', 'Infrastructure', 'Automation & AI'] as const;
+
+function statusBadgeClass(status: string): string {
+  if (status === 'Live') return 'badge badge-live';
+  if (status === 'Active') return 'badge badge-active';
+  return 'badge badge-staged';
+}
+---
+
+<BaseLayout title={SITE.title} description={SITE.description}>
+  <section class="hero">
+    <div class="status-pill">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span>{SITE.status}</span>
+    </div>
+
+    <h1>{SITE.headline}</h1>
+    <p class="hero-intro">{SITE.intro}</p>
+
+    <div class="link-row">
+      <a class="btn btn-primary" href={`mailto:${SITE.links.email}`}>
+        Get in touch
+      </a>
+      <a class="btn" href={SITE.links.github} target="_blank" rel="noopener noreferrer">
+        GitHub
+      </a>
+      {SITE.links.linkedin && (
+        <a class="btn" href={SITE.links.linkedin} target="_blank" rel="noopener noreferrer">
+          LinkedIn
+        </a>
+      )}
+      {SITE.links.resume && (
+        <a class="btn" href={SITE.links.resume} target="_blank" rel="noopener noreferrer">
+          Resume (PDF)
+        </a>
+      )}
+      <a class="btn" href="/homelab/">Home Lab Architecture</a>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="focus-heading">
+    <div class="section-header">
+      <h2 id="focus-heading" class="section-title">Focus Areas</h2>
+    </div>
+
+    <div class="focus-grid">
+      {
+        FOCUS_AREAS.map((area) => (
+          <div class="focus-card">
+            <h3>{area.title}</h3>
+            <p>{area.description}</p>
+            <div class="tag-list" style="margin-top: auto; padding-top: 0.35rem;">
+              {area.skills.map((skill) => (
+                <span class="tag">{skill}</span>
+              ))}
+            </div>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <section id="projects" class="section" aria-labelledby="projects-heading">
+    <div class="section-header">
+      <h2 id="projects-heading" class="section-title">Selected Projects</h2>
+      <div class="filter-bar" role="group" aria-label="Filter projects by category">
+        {
+          categories.map((cat, idx) => (
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter={cat}
+              aria-pressed={idx === 0 ? 'true' : 'false'}
+            >
+              {cat}
+            </button>
+          ))
+        }
+      </div>
+    </div>
+
+    <div class="project-list" id="project-list">
+      {
+        projects.map((project) => (
+          <a
+            class="project-card"
+            href={`/projects/${project.id}/`}
+            data-category={project.data.category}
+          >
+            <div class="project-top">
+              <div class="project-meta">
+                <span class="badge badge-category">{project.data.category}</span>
+                <span class={statusBadgeClass(project.data.status)}>{project.data.status}</span>
+              </div>
+              <span class="project-date">{project.data.date}</span>
+            </div>
+
+            <h3>{project.data.title}</h3>
+            <p class="project-summary">{project.data.summary}</p>
+            <div class="project-highlight">{project.data.highlight}</div>
+
+            <div class="project-bottom">
+              <div class="tag-list">
+                {project.data.stack.slice(0, 6).map((tech) => (
+                  <span class="tag">{tech}</span>
+                ))}
+              </div>
+              <span class="read-more">
+                Read case study <span class="arrow" aria-hidden="true">→</span>
+              </span>
+            </div>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="lab-preview-heading">
+    <div class="section-header">
+      <h2 id="lab-preview-heading" class="section-title">Home Lab Topology</h2>
+      <a class="section-link" href="/homelab/">Hardware &amp; security controls →</a>
+    </div>
+    <HomeLabDiagram />
+  </section>
+
+  <script is:inline>
+    (() => {
+      const buttons = Array.from(document.querySelectorAll('.filter-btn'));
+      const cards = Array.from(document.querySelectorAll('#project-list .project-card'));
+      if (!buttons.length || !cards.length) return;
+
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const selected = btn.getAttribute('data-filter');
+          buttons.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+          cards.forEach((card) => {
+            const match = selected === 'All' || card.getAttribute('data-category') === selected;
+            card.hidden = !match;
+          });
+        });
+      });
+    })();
+  </script>
+</BaseLayout>
