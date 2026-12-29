@@ -1,0 +1,239 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [13 0 R 15 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Title (Kevin Emami - Resume) /Author (Kevin Emami) /Subject (Network Engineering, Cybersecurity & Applied AI) >>
+endobj
+7 0 obj
+<< /Length 10120 >>
+stream
+BT /F2 18.50 Tf 0.067 0.075 0.082 rg 38.00 742.00 Td (Kevin Emami) Tj ET
+BT /F1 11.00 Tf 0.722 0.749 0.776 rg 162.18 743.50 Td (|) Tj ET
+BT /F2 8.90 Tf 0.059 0.463 0.431 rg 172.18 743.80 Td (Network Engineering \267 Cybersecurity \267 Applied AI & Automation) Tj ET
+BT /F1 8.50 Tf 0.227 0.251 0.275 rg 38.00 728.00 Td (Charlotte, NC) Tj ET
+BT /F1 8.50 Tf 0.478 0.510 0.541 rg 89.48 728.00 Td (  \267  ) Tj ET
+BT /F1 8.50 Tf 0.059 0.463 0.431 rg 101.30 728.00 Td (hi@tuckers.place) Tj ET
+BT /F1 8.50 Tf 0.478 0.510 0.541 rg 166.61 728.00 Td (  \267  ) Tj ET
+BT /F1 8.50 Tf 0.059 0.463 0.431 rg 178.43 728.00 Td (tuckers.place) Tj ET
+BT /F1 8.50 Tf 0.478 0.510 0.541 rg 228.50 728.00 Td (  \267  ) Tj ET
+BT /F1 8.50 Tf 0.059 0.463 0.431 rg 240.32 728.00 Td (github.com/h00d-rat) Tj ET
+BT /F1 8.50 Tf 0.478 0.510 0.541 rg 315.91 728.00 Td (  \267  ) Tj ET
+BT /F1 8.50 Tf 0.059 0.463 0.431 rg 327.72 728.00 Td (linkedin.com/in/kemami1) Tj ET
+1.30 w 0.086 0.094 0.102 RG 38.00 722.00 m 574.00 722.00 l S
+BT /F2 8.80 Tf 0.55 Tc 0.059 0.463 0.431 rg 38.00 704.00 Td (SUMMARY) Tj ET
+BT 0 Tc ET
+0.70 w 0.839 0.851 0.863 RG 38.00 700.80 m 574.00 700.80 l S
+BT /F1 8.90 Tf 0.149 0.165 0.180 rg 38.00 690.50 Td (IT and systems generalist returning to full-time tech with 5+ years of enterprise ERP and data support experience, 10 years of) Tj ET
+BT /F1 8.90 Tf 0.149 0.165 0.180 rg 38.00 678.40 Td (small-business management, and a hands-on home lab focused on networking, security hardening, and Python automation. Currently) Tj ET
+BT /F1 8.90 Tf 0.149 0.165 0.180 rg 38.00 666.30 Td (completing CompTIA and Cisco CCNA coursework at Central Piedmont Community College \(target June 2027\) after earning a B.S.B.A.) Tj ET
+BT /F1 8.90 Tf 0.149 0.165 0.180 rg 38.00 654.20 Td (in Management Information Systems \(Cum Laude\) from UNC Charlotte. Targeting junior Network Engineering, Cybersecurity, and) Tj ET
+BT /F1 8.90 Tf 0.149 0.165 0.180 rg 38.00 642.10 Td (applied AI/automation roles.) Tj ET
+BT /F2 8.80 Tf 0.55 Tc 0.059 0.463 0.431 rg 38.00 617.00 Td (TECHNICAL SKILLS) Tj ET
+BT 0 Tc ET
+0.70 w 0.839 0.851 0.863 RG 38.00 613.80 m 574.00 613.80 l S
+BT /F2 8.85 Tf 0.067 0.075 0.082 rg 38.00 603.50 Td (Networking & Infrastructure: ) Tj ET
+BT /F1 8.85 Tf 0.149 0.165 0.180 rg 160.44 603.50 Td (Ubiquiti UniFi \(VLANs, IoT segmentation, VPN\), Tailscale / WireGuard, Proxmox VE \(KVM, LXC\),) Tj ET
+BT /F1 8.85 Tf 0.149 0.165 0.180 rg 38.00 591.60 Td (Synology DSM \(Btrfs, RAID, SMB, SFTP\), DNS / DNSSEC, SPF / DKIM / DMARC, UFW & Proxmox Firewalls) Tj ET
+BT /F2 8.85 Tf 0.067 0.075 0.082 rg 38.00 578.10 Td (Security & Hardening: ) Tj ET
+BT /F1 8.85 Tf 0.149 0.165 0.180 rg 133.40 578.10 Td (TLS 1.2/1.3, HSTS, CSP, LUKS full-disk encryption, Docker container isolation, Restic \(AES-256\), immutable) Tj ET
+BT /F1 8.85 Tf 0.149 0.165 0.180 rg 38.00 566.20 Td (WORM snapshots, Cloudflare Workers & Transform Rules, GitHub Rulesets & Secret Scanning) Tj ET
+BT /F2 8.85 Tf 0.067 0.075 0.082 rg 38.00 552.70 Td (Scripting, Data & Tools: ) Tj ET
+BT /F1 8.85 Tf 0.149 0.165 0.180 rg 140.78 552.70 Td (Python 3, Bash, SQL / SQL Server, SwiftUI, GNU rsync, Git, Docker / Portainer, Astro / HTML / CSS /) Tj ET
+BT /F1 8.85 Tf 0.149 0.165 0.180 rg 38.00 540.80 Td (JavaScript, Excel \(macros, VLOOKUP, pivot tables\), Microsoft Access, AI-assisted document parsing) Tj ET
+BT /F2 8.85 Tf 0.067 0.075 0.082 rg 38.00 527.30 Td (Operating Systems: ) Tj ET
+BT /F1 8.85 Tf 0.149 0.165 0.180 rg 124.07 527.30 Td (Linux \(Debian, SCO Unix\), macOS, Windows) Tj ET
+BT /F2 8.80 Tf 0.55 Tc 0.059 0.463 0.431 rg 38.00 501.80 Td (TECHNICAL PROJECTS & HOME LAB) Tj ET
+BT 0 Tc ET
+BT /F1 8.00 Tf 0.353 0.388 0.424 rg 426.83 501.80 Td (Case studies & diagrams at ) Tj ET
+BT /F1 8.00 Tf 0.059 0.463 0.431 rg 526.87 501.80 Td (tuckers.place) Tj ET
+0.70 w 0.839 0.851 0.863 RG 38.00 498.60 m 574.00 498.60 l S
+BT /F2 9.15 Tf 0.067 0.075 0.082 rg 38.00 488.30 Td (Personal Home Lab Environment) Tj ET
+BT /F1 7.95 Tf 0.333 0.369 0.404 rg 401.02 488.30 Td (Proxmox VE \267 Ubiquiti UniFi \267 Synology DS1522+) Tj ET
+BT /F1 8.90 Tf 0.059 0.463 0.431 rg 40.50 476.00 Td (\225) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 476.00 Td (Run a home lab built around an Intel N150 Proxmox VE mini-PC \(KVM VMs and LXC containers\), a Synology DS1522+ NAS \(Btrfs,) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 463.90 Td (10GbE\), and a Ubiquiti UniFi network with custom VLANs for IoT segmentation and VPN remote access.) Tj ET
+BT /F1 8.90 Tf 0.059 0.463 0.431 rg 40.50 450.40 Td (\225) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 450.40 Td (Keep zero ports exposed on the public router; route private admin and service traffic through Tailscale WireGuard with tag-based) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 438.30 Td (ACLs, default-deny UFW/Proxmox firewalls, and daily immutable Btrfs snapshots.) Tj ET
+BT /F1 8.90 Tf 0.059 0.463 0.431 rg 40.50 424.80 Td (\225) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 424.80 Td (Manage self-hosted containers with Docker and Portainer, including automated TLS handling and 3-2-1 offsite backup workflows.) Tj ET
+BT /F2 9.15 Tf 0.067 0.075 0.082 rg 38.00 407.80 Td (Multi-Tier File Sync & macOS Offsite Backup App) Tj ET
+BT /F1 7.95 Tf 0.333 0.369 0.404 rg 406.11 407.80 Td (Python 3 \267 SwiftUI \267 GNU rsync \267 Synology DSM) Tj ET
+BT /F1 8.90 Tf 0.059 0.463 0.431 rg 40.50 395.50 Td (\225) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 395.50 Td (Built a hub-and-spoke sync setup across a Synology NAS, portable APFS drive, and MacBook Pro so accidental deletions or sync) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 383.40 Td (loops cannot wipe files across endpoints.) Tj ET
+BT /F1 8.90 Tf 0.059 0.463 0.431 rg 40.50 369.90 Td (\225) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 369.90 Td (Wrote parallel Python 3 \(os.scandir + ThreadPoolExecutor\) pre-sync audits that cut ~118 GiB of duplicate transfers, cleaned up 53) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 357.80 Td (SMB-unsafe filenames, and verified 39,948 files with zero conflicts.) Tj ET
+BT /F1 8.90 Tf 0.059 0.463 0.431 rg 40.50 344.30 Td (\225) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 344.30 Td (Built a native SwiftUI macOS app and Python/GNU rsync 3.5.2 backup runner with 9 pre-flight checks; isolated a macOS openrsync) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 332.20 Td (SMB crash, recovered 9,481 split-brain photo database files flagged by dry-run checks, sped up SMB dry-runs from 2h 06m to 7m) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 320.10 Td (22s, and completed a 476,634-file \(1.64 TiB\) cold-storage run with zero errors.) Tj ET
+BT /F2 9.15 Tf 0.067 0.075 0.082 rg 38.00 303.10 Td (Hardened Edge Portfolio & Email Security \(tuckers.place\)) Tj ET
+BT /F1 7.95 Tf 0.333 0.369 0.404 rg 436.16 303.10 Td (Cloudflare Workers \267 Astro \267 DNS / TLS) Tj ET
+BT /F1 8.90 Tf 0.059 0.463 0.431 rg 40.50 290.80 Td (\225) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 290.80 Td (Built and deployed a minimalist static Astro site on Cloudflare Workers Static Assets with zero exposed origin IPs and zero third-party) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 278.70 Td (browser requests.) Tj ET
+BT /F1 8.90 Tf 0.059 0.463 0.431 rg 40.50 265.20 Td (\225) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 265.20 Td (Configured Full \(Strict\) TLS 1.2+/1.3, HSTS, DNSSEC, a www-to-apex 301 redirect, operational SSL/DDoS alerts, and a) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 253.10 Td (zero-third-party CSP via Cloudflare Transform Rules \(which caught and led to removing an accidental analytics script\).) Tj ET
+BT /F1 8.90 Tf 0.059 0.463 0.431 rg 40.50 239.60 Td (\225) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 239.60 Td (Set up two-way custom domain email \(hi@tuckers.place\) via iCloud+ with aligned SPF/DKIM and enforced DMARC p=reject;) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 227.50 Td (sp=reject, plus GitHub branch rulesets, Dependabot, and secret scanning.) Tj ET
+BT /F2 9.15 Tf 0.067 0.075 0.082 rg 38.00 210.50 Td (Zero-Trust Self-Hosted Document Vault \(Staged Blueprint\)) Tj ET
+BT /F1 7.95 Tf 0.333 0.369 0.404 rg 426.43 210.50 Td (Proxmox VE \267 Debian 13 \267 Docker \267 Restic) Tj ET
+BT /F1 8.90 Tf 0.059 0.463 0.431 rg 40.50 198.20 Td (\225) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 198.20 Td (Designed and scripted a 13-file deployment bundle for a private Paperless-ngx document vault inside a LUKS-encrypted Debian 13) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 186.10 Td (KVM VM \(PostgreSQL 18, Valkey 9, and Gotenberg 8 with Chromium JavaScript disabled\).) Tj ET
+BT /F1 8.90 Tf 0.059 0.463 0.431 rg 40.50 172.60 Td (\225) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 172.60 Td (Bound the app strictly to 127.0.0.1 behind Tailscale Serve HTTPS and TOTP MFA, with nightly systemd pg_dump + AES-256 Restic) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 160.50 Td (backups over SFTP to a restricted NAS account backed by 14\22630 day WORM snapshots and an automated restore-test script.) Tj ET
+BT /F2 9.15 Tf 0.067 0.075 0.082 rg 38.00 143.50 Td (Automated Payroll Reconciliation & Audit Pipeline) Tj ET
+BT /F1 7.95 Tf 0.333 0.369 0.404 rg 404.32 143.50 Td (Python 3 \267 HTML / SVG \267 Scheduled Automation) Tj ET
+BT /F1 8.90 Tf 0.059 0.463 0.431 rg 40.50 131.20 Td (\225) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 131.20 Td (Built a Python pipeline reconciling 59 bi-weekly pay cycles \(3,040+ logged hours\) from exported .xlsx timesheets and PDF pay) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 119.10 Td (statements, pairing AI-assisted field extraction with deterministic Python checks.) Tj ET
+BT /F1 8.90 Tf 0.059 0.463 0.431 rg 40.50 105.60 Td (\225) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 105.60 Td (Compiled verified records into a single-file offline HTML/SVG audit dashboard \(zero external CDN calls, printable PDF layout,) Tj ET
+BT /F1 8.90 Tf 0.141 0.157 0.173 rg 49.50 93.50 Td (separate queue for unverified statements\) alongside twice-daily automated inbox monitoring.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [101.30 726.00 166.61 736.50] /Border [0 0 0] /A << /Type /Action /S /URI /URI (mailto:hi@tuckers.place) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [178.43 726.00 228.50 736.50] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://tuckers.place) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [240.32 726.00 315.91 736.50] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://github.com/h00d-rat) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [327.72 726.00 420.77 736.50] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://www.linkedin.com/in/kemami1) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [526.87 499.80 574.00 509.80] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://tuckers.place) >> >>
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R /Annots [8 0 R 9 0 R 10 0 R 11 0 R 12 0 R] >>
+endobj
+14 0 obj
+<< /Length 7531 >>
+stream
+BT /F2 8.80 Tf 0.55 Tc 0.059 0.463 0.431 rg 38.00 749.50 Td (IT & DATA EXPERIENCE) Tj ET
+BT 0 Tc ET
+0.70 w 0.839 0.851 0.863 RG 38.00 746.30 m 574.00 746.30 l S
+BT /F2 9.20 Tf 0.067 0.075 0.082 rg 38.00 736.00 Td (Data Analyst \(Contract\)) Tj ET
+BT /F1 8.95 Tf 0.227 0.251 0.275 rg 140.23 736.00 Td (  \267  Wells Fargo, Charlotte, NC) Tj ET
+BT /F1 8.35 Tf 0.294 0.329 0.361 rg 489.06 736.00 Td (May 2014 \226 June 2014) Tj ET
+BT /F1 8.95 Tf 0.059 0.463 0.431 rg 40.50 723.40 Td (\225) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 723.40 Td (Investigated and resolved online access issues for Institutional Retirement and Trust participants and enterprise business partners.) Tj ET
+BT /F1 8.95 Tf 0.059 0.463 0.431 rg 40.50 709.60 Td (\225) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 709.60 Td (Cross-checked data across multiple internal systems to catch sync mismatches and reduce security risk before they affected end) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 697.20 Td (users.) Tj ET
+BT /F1 8.95 Tf 0.059 0.463 0.431 rg 40.50 683.40 Td (\225) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 683.40 Td (Built Excel \(macros, VLOOKUPs\) and Microsoft Access reports, worked enterprise EACO tickets, and documented team) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 671.00 Td (procedures.) Tj ET
+BT /F2 9.20 Tf 0.067 0.075 0.082 rg 38.00 652.70 Td (Data Analyst \226 ERP Conversion) Tj ET
+BT /F1 8.95 Tf 0.227 0.251 0.275 rg 176.04 652.70 Td (  \267  Mood Media \(Muzak LLC\), Fort Mill, SC) Tj ET
+BT /F1 8.35 Tf 0.294 0.329 0.361 rg 476.53 652.70 Td (October 2013 \226 April 2014) Tj ET
+BT /F1 8.95 Tf 0.059 0.463 0.431 rg 40.50 640.10 Td (\225) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 640.10 Td (Verified ERP data migration into the data warehouse, mapping legacy customer classifications to Oracle industry schemas and) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 627.70 Td (validating transformed data.) Tj ET
+BT /F1 8.95 Tf 0.059 0.463 0.431 rg 40.50 613.90 Td (\225) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 613.90 Td (Wrote SQL Server queries alongside Excel \(macros, VLOOKUPs\) and Access reports to surface open work orders and cleanup) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 601.50 Td (items ahead of cutover.) Tj ET
+BT /F2 9.20 Tf 0.067 0.075 0.082 rg 38.00 583.20 Td (Data Specialist) Tj ET
+BT /F1 8.95 Tf 0.227 0.251 0.275 rg 103.45 583.20 Td (  \267  OmniSolv, Charlotte, NC) Tj ET
+BT /F1 8.35 Tf 0.294 0.329 0.361 rg 488.13 583.20 Td (June 2012 \226 April 2013) Tj ET
+BT /F1 8.95 Tf 0.059 0.463 0.431 rg 40.50 570.60 Td (\225) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 570.60 Td (Acted as lead contact for EDI invoices and configured Prophet 21 ERP settings to prevent billing and invoice errors.) Tj ET
+BT /F1 8.95 Tf 0.059 0.463 0.431 rg 40.50 556.80 Td (\225) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 556.80 Td (Set up new items and vendors for clients and maintained up-to-date Data Management team procedures.) Tj ET
+BT /F2 9.20 Tf 0.067 0.075 0.082 rg 38.00 538.50 Td (Applications Analyst) Tj ET
+BT /F1 8.95 Tf 0.227 0.251 0.275 rg 129.00 538.50 Td (  \267  Muzak LLC, Fort Mill, SC) Tj ET
+BT /F1 8.35 Tf 0.294 0.329 0.361 rg 489.98 538.50 Td (July 2008 \226 June 2012) Tj ET
+BT /F1 8.95 Tf 0.059 0.463 0.431 rg 40.50 525.90 Td (\225) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 525.90 Td (Lead support contact for a SCO Unix ERP system serving 1,100+ users company-wide; tested installations, upgrades, and system) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 513.50 Td (security.) Tj ET
+BT /F1 8.95 Tf 0.059 0.463 0.431 rg 40.50 499.70 Td (\225) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 499.70 Td (Built operational and monthly IT ticket reports from Hyperion/Brio, SQL, and the data warehouse using Excel pivot tables, formulas,) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 487.30 Td (macros, and VLOOKUPs.) Tj ET
+BT /F1 8.95 Tf 0.059 0.463 0.431 rg 40.50 473.50 Td (\225) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 473.50 Td (Gathered requirements, ran user acceptance testing \(UAT\), wrote ERP design and wiki documentation, and improved workflows to) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 461.10 Td (cut repeat support tickets.) Tj ET
+BT /F2 8.80 Tf 0.55 Tc 0.059 0.463 0.431 rg 38.00 430.80 Td (OPERATIONS & MANAGEMENT EXPERIENCE) Tj ET
+BT 0 Tc ET
+0.70 w 0.839 0.851 0.863 RG 38.00 427.60 m 574.00 427.60 l S
+BT /F2 9.20 Tf 0.067 0.075 0.082 rg 38.00 417.30 Td (Sales Associate & Notary Public) Tj ET
+BT /F1 8.95 Tf 0.227 0.251 0.275 rg 179.12 417.30 Td (  \267  The UPS Store, Charlotte, NC) Tj ET
+BT /F1 8.35 Tf 0.294 0.329 0.361 rg 489.06 417.30 Td (August 2024 \226 Present) Tj ET
+BT /F1 8.95 Tf 0.059 0.463 0.431 rg 40.50 404.70 Td (\225) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 404.70 Td (Commissioned North Carolina Notary Public witnessing and verifying signatures on affidavits, powers of attorney, and loan) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 392.30 Td (documents.) Tj ET
+BT /F1 8.95 Tf 0.059 0.463 0.431 rg 40.50 378.50 Td (\225) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 378.50 Td (Handle shipping pricing, custom packing, print/document finishing, inventory, and daily opening/closing procedures with high) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 366.10 Td (accuracy.) Tj ET
+BT /F2 9.20 Tf 0.067 0.075 0.082 rg 38.00 347.80 Td (Pawn Broker / Manager) Tj ET
+BT /F1 8.95 Tf 0.227 0.251 0.275 rg 139.74 347.80 Td (  \267  EZ Pawn and Jewelry, Salisbury, NC) Tj ET
+BT /F1 8.35 Tf 0.294 0.329 0.361 rg 478.84 347.80 Td (June 2014 \226 August 2024) Tj ET
+BT /F1 8.95 Tf 0.059 0.463 0.431 rg 40.50 335.20 Td (\225) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 335.20 Td (Managed daily store operations for 10 years, including loan and purchase valuation, inventory control, security, and daily) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 322.80 Td (cash/banking handling.) Tj ET
+BT /F1 8.95 Tf 0.059 0.463 0.431 rg 40.50 309.00 Td (\225) Tj ET
+BT /F1 8.95 Tf 0.141 0.157 0.173 rg 49.50 309.00 Td (Launched and ran the store's eBay channel, growing online sales from ~$5k in 2014 to an average of $70k\226$90k/year by 2023.) Tj ET
+BT /F2 8.80 Tf 0.55 Tc 0.059 0.463 0.431 rg 38.00 278.70 Td (EDUCATION & CERTIFICATIONS) Tj ET
+BT 0 Tc ET
+0.70 w 0.839 0.851 0.863 RG 38.00 275.50 m 574.00 275.50 l S
+BT /F2 9.15 Tf 0.067 0.075 0.082 rg 38.00 265.20 Td (Central Piedmont Community College) Tj ET
+BT /F1 8.90 Tf 0.227 0.251 0.275 rg 202.22 265.20 Td (  \267  Charlotte, NC) Tj ET
+BT /F1 8.35 Tf 0.294 0.329 0.361 rg 508.55 265.20 Td (Target June 2027) Tj ET
+BT /F1 8.85 Tf 0.176 0.196 0.216 rg 38.00 253.00 Td (IT & Cybersecurity Certification Track \(In Progress\) \227 Preparing for: CompTIA A+, Network+, Security+, CySA+, and Cisco CCNA) Tj ET
+BT /F2 9.15 Tf 0.067 0.075 0.082 rg 38.00 236.70 Td (University of North Carolina at Charlotte) Tj ET
+BT /F1 8.90 Tf 0.227 0.251 0.275 rg 212.89 236.70 Td (  \267  Charlotte, NC) Tj ET
+BT /F1 8.35 Tf 0.294 0.329 0.361 rg 537.34 236.70 Td (May 2008) Tj ET
+BT /F1 8.85 Tf 0.176 0.196 0.216 rg 38.00 224.50 Td (B.S.B.A. in Management Information Systems, Cum Laude) Tj ET
+BT /F2 9.15 Tf 0.067 0.075 0.082 rg 38.00 208.20 Td (North Carolina Notary Public) Tj ET
+BT /F1 8.90 Tf 0.227 0.251 0.275 rg 163.07 208.20 Td (  \267  State of North Carolina) Tj ET
+BT /F1 8.35 Tf 0.294 0.329 0.361 rg 476.55 208.20 Td (Commission through 2030) Tj ET
+BT /F1 8.85 Tf 0.176 0.196 0.216 rg 38.00 196.00 Td (Active Commission) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 14 0 R >>
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000123 00000 n 
+0000000220 00000 n 
+0000000322 00000 n 
+0000000427 00000 n 
+0000000559 00000 n 
+0000010732 00000 n 
+0000010895 00000 n 
+0000011056 00000 n 
+0000011224 00000 n 
+0000011400 00000 n 
+0000011562 00000 n 
+0000011752 00000 n 
+0000019336 00000 n 
+trailer
+<< /Size 16 /Root 1 0 R /Info 6 0 R >>
+startxref
+19484
+%%EOF

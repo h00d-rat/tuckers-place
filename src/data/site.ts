@@ -28,8 +28,8 @@ export const SITE = {
   links: {
     github: 'https://github.com/h00d-rat',
     email: 'hi@tuckers.place', // iCloud+ Custom Email Domain (SPF + DKIM + DMARC p=reject)
-    linkedin: 'https://www.linkedin.com/in/kemami1', // Paste your LinkedIn URL here when ready (hidden while empty)
-    resume: '', // Drop public/resume.pdf and set '/resume.pdf' when ready
+    linkedin: 'https://www.linkedin.com/in/kemami1',
+    resume: '/Kevin-Emami-Resume.pdf', // Public portfolio PDF (no street address or phone)
   },
 } as const;
 
@@ -38,8 +38,8 @@ export const FOCUS_AREAS: FocusArea[] = [
     title: 'Network & Systems Engineering',
     tag: 'Infrastructure',
     description:
-      'Virtualization, private overlay networking, firewall policy design, and multi-tier storage topologies built for uptime and clean recovery.',
-    skills: ['Proxmox VE', 'Tailscale / WireGuard', 'UFW & Firewalling', 'DNSSEC / DMARC', 'Synology Btrfs', 'SMB / SFTP'],
+      'Virtualization, Ubiquiti UniFi VLAN segmentation, private overlay networking, firewall policy design, and multi-tier storage topologies built for uptime and clean recovery.',
+    skills: ['Ubiquiti UniFi / VLANs', 'Proxmox VE', 'Tailscale / WireGuard', 'UFW & Firewalling', 'DNSSEC / DMARC', 'Synology Btrfs'],
   },
   {
     title: 'Cybersecurity & Hardening',
@@ -59,10 +59,16 @@ export const FOCUS_AREAS: FocusArea[] = [
 
 export const LAB_NODES: LabNode[] = [
   {
+    name: 'Network & VLAN Edge',
+    hardware: 'Ubiquiti UniFi Network Stack · Custom VLANs & VPN',
+    role: 'Segmented LAN architecture isolating IoT devices from core compute, storage, and management subnets, paired with VPN remote access.',
+    controls: 'Inter-VLAN firewall rules, IoT network isolation, zero public router port forwards.',
+  },
+  {
     name: 'Compute Hypervisor',
     hardware: 'Proxmox VE Mini-PC · Intel N150 (4-core) · 16 GB RAM · 500 GB NVMe',
-    role: 'Isolated KVM virtual machines (LUKS full-disk encrypted) and segmented LXC containers for self-hosted services and security testing.',
-    controls: 'Datacenter & per-VM firewall (default DROP), QEMU Guest Agent, unattended security upgrades.',
+    role: 'Isolated KVM virtual machines (LUKS full-disk encrypted), segmented LXC containers, and self-hosted Docker stacks managed via Portainer.',
+    controls: 'Datacenter & per-VM firewall (default DROP), QEMU Guest Agent, unattended security upgrades, automated TLS monitoring.',
   },
   {
     name: 'Central Storage Hub',
