@@ -27,7 +27,7 @@ export const SITE = {
   location: 'North Carolina, US',
   links: {
     github: 'https://github.com/h00d-rat',
-    email: 'hi@tuckers.place', // Enable Cloudflare Email Routing -> forward to your inbox
+    email: 'hi@tuckers.place', // iCloud+ Custom Email Domain (SPF + DKIM + DMARC p=reject)
     linkedin: 'https://www.linkedin.com/in/kemami1', // Paste your LinkedIn URL here when ready (hidden while empty)
     resume: '', // Drop public/resume.pdf and set '/resume.pdf' when ready
   },
@@ -39,14 +39,14 @@ export const FOCUS_AREAS: FocusArea[] = [
     tag: 'Infrastructure',
     description:
       'Virtualization, private overlay networking, firewall policy design, and multi-tier storage topologies built for uptime and clean recovery.',
-    skills: ['Proxmox VE', 'Tailscale / WireGuard', 'UFW & Firewalling', 'DNS & TLS', 'Synology Btrfs', 'SMB / SFTP'],
+    skills: ['Proxmox VE', 'Tailscale / WireGuard', 'UFW & Firewalling', 'DNSSEC / DMARC', 'Synology Btrfs', 'SMB / SFTP'],
   },
   {
     title: 'Cybersecurity & Hardening',
     tag: 'Security',
     description:
       'Defense-in-depth architecture eliminating public attack surfaces through encryption at rest, least-privilege isolation, and automated restore drills.',
-    skills: ['Zero-Trust ACLs', 'LUKS FDE', 'Docker Hardening', 'Immutable Snapshots', 'Restic AES-256', 'Audit Drills'],
+    skills: ['Zero-Trust ACLs', 'LUKS FDE', 'TLS / CSP / HSTS', 'Docker Hardening', 'Immutable Snapshots', 'Restic AES-256'],
   },
   {
     title: 'Automation & Applied AI',
@@ -74,12 +74,12 @@ export const LAB_NODES: LabNode[] = [
     name: 'Private Overlay Network',
     hardware: 'Tailscale WireGuard Mesh + Tailscale Serve',
     role: 'Zero-exposure remote ingress with automatic HTTPS certificates—no router port forwarding or public admin interfaces.',
-    controls: 'Declarative tag-based ACLs (`tag:paperless`), loopback-only service binding (`127.0.0.1`), MFA enforcement.',
+    controls: 'Declarative tag-based ACLs (tag:paperless), loopback-only service binding (127.0.0.1), MFA enforcement.',
   },
   {
     name: '3-2-1 Offsite Tier',
     hardware: '4 TB APFS Cold-Storage Drive + Encrypted Cloud Replication',
     role: 'Air-gapped physical safe copy orchestrated via custom SwiftUI/Python tooling plus nightly client-side encrypted cloud backups.',
-    controls: '8 automated pre-flight checks, dry-run validation, non-destructive timestamped archive versioning.',
+    controls: '9 automated pre-flight checks (incl. GNU rsync engine), parallel dry-run validation, non-destructive timestamped archive versioning.',
   },
 ];

@@ -104,5 +104,5 @@ All deployment templates and operational runbooks are staged and reviewed for cl
 
 - **Infrastructure & Hardening:** `01-init-vm-security.sh` (unattended upgrades, Docker, Tailscale, Restic, UFW), Proxmox firewall guide, and `tailscale-acl.hujson`.
 - **Application Stack:** Hardened `docker-compose.yml` (PostgreSQL 18 `/var/lib/postgresql` mount, Valkey 9, healthcheck ordering) and environment template.
-- **Backup & Recovery:** `03-backup-to-tucknas.sh`, `04-test-restore.sh`, `paperless-backup.{service,timer}`, and Synology DSM SFTP + Immutable Snapshot checklist.
+- **Backup & Recovery:** `03-backup-to-nas.sh`, `04-test-restore.sh`, `paperless-backup.{service,timer}`, and Synology DSM SFTP + Immutable Snapshot checklist.
 - **Information Architecture:** Standardized document taxonomy, auto-tagging rules, and a physical break-glass recovery protocol keeping master keys strictly outside the document store.

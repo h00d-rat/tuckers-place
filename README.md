@@ -25,12 +25,16 @@ Drop a new `.md` file into `src/content/projects/` with the required frontmatter
 
 Edit `src/data/site.ts` to update your name, email (`hi@tuckers.place`), LinkedIn URL, or resume PDF path (`public/resume.pdf` -> `'/resume.pdf'`).
 
+## Security & Email Posture
+
+* **Edge Transport & Headers:** Cloudflare Full (Strict) SSL, `TLS 1.2+` / `TLS 1.3`, HSTS (`max-age=15552000; includeSubDomains; nosniff`), DNSSEC (`ECDSAP256SHA256`), and Zone Response Header Transform Rules enforcing a zero-third-party `Content-Security-Policy`, `X-Frame-Options: DENY`, `Referrer-Policy`, `Permissions-Policy`, `COOP`, and `CORP`.
+* **Email (`hi@tuckers.place`):** Two-way **iCloud+ Custom Email Domain** with aligned SPF (`include:icloud.com`), DKIM (`sig1._domainkey`), and enforced `DMARC p=reject; sp=reject`.
+* **Repository Hygiene:** Dependabot alerts & security updates, `Protect main history` ruleset (blocking force-pushes & branch deletion), Secret Scanning + Push Protection, and unused repo features disabled.
+
 ## Deploying to `tuckers.place` (GitHub -> Cloudflare Workers Builds)
 
-1. Push this repository to GitHub (e.g., `h00d-rat/tuckers-place`).
-2. In the **Cloudflare Dashboard -> Compute (Workers) -> Workers & Pages -> Create -> Import a repository**, connect your GitHub repo.
-3. Configure the build settings:
+1. Push changes to `h00d-rat/tuckers-place` (`main`).
+2. In the **Cloudflare Dashboard -> Compute (Workers) -> Workers & Pages -> `tuckers-place` -> Settings -> Build**, optionally connect the GitHub repo for automatic push-to-deploy:
    - **Build command:** `npm run build`
    - **Deploy command:** `npx wrangler deploy`
-4. After the first deploy, open the Worker's **Settings -> Domains & Routes -> Add -> Custom Domain** and add `tuckers.place` (and optionally `www.tuckers.place`).
-5. *(Optional)* In Cloudflare **Email -> Email Routing**, route `hi@tuckers.place` to your personal inbox.
+3. Custom domains `tuckers.place` and `www.tuckers.place` are configured in `wrangler.jsonc`.
