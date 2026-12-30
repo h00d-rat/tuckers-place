@@ -23,13 +23,13 @@ Drop a new `.md` file into `src/content/projects/` with the required frontmatter
 
 ## Personalizing Links & Info
 
-Edit `src/data/site.ts` to update your name, email (`hi@tuckers.place`), LinkedIn URL, or resume PDF path (`public/resume.pdf` -> `'/resume.pdf'`).
+Edit `src/data/site.ts` to update your name, email (`hi@tuckers.place`), LinkedIn URL, or resume PDF path (`public/Kevin-Emami-Resume.pdf` -> `'/Kevin-Emami-Resume.pdf'`).
 
 ## Security & Email Posture
 
-* **Edge Transport & Headers:** Cloudflare Full (Strict) SSL, `TLS 1.2+` / `TLS 1.3`, HSTS (`max-age=15552000; includeSubDomains; nosniff`), DNSSEC (`ECDSAP256SHA256`), and Zone Response Header Transform Rules enforcing a zero-third-party `Content-Security-Policy`, `X-Frame-Options: DENY`, `Referrer-Policy`, `Permissions-Policy`, `COOP`, and `CORP`.
+* **Edge Transport, Routing & Headers:** Cloudflare Registrar lock + WHOIS privacy, Full (Strict) SSL, `TLS 1.2+` / `TLS 1.3`, HSTS (`max-age=15552000; includeSubDomains; nosniff`), DNSSEC (`ECDSAP256SHA256`), `www` -> apex `301` Dynamic Redirect Rule, Email Obfuscation disabled (untouched static HTML), Universal SSL & HTTP DDoS email alerts, and Zone Response Header Transform Rules enforcing a zero-third-party `Content-Security-Policy`, `X-Frame-Options: DENY`, `Referrer-Policy`, `Permissions-Policy`, `COOP`, and `CORP`.
 * **Email (`hi@tuckers.place`):** Two-way **iCloud+ Custom Email Domain** with aligned SPF (`include:icloud.com`), DKIM (`sig1._domainkey`), and enforced `DMARC p=reject; sp=reject`.
-* **Repository Hygiene:** Dependabot alerts & security updates, `Protect main history` ruleset (blocking force-pushes & branch deletion), Secret Scanning + Push Protection, and unused repo features disabled.
+* **Repository Hygiene:** Dependabot alerts & security updates, `Protect main history` ruleset (blocking force-pushes & branch deletion), Secret Scanning + Push Protection, `delete_branch_on_merge`, and unused repo features disabled.
 
 ## Deploying to `tuckers.place` (GitHub -> Cloudflare Workers Builds)
 

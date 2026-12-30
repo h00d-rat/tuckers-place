@@ -24,7 +24,7 @@ export const SITE = {
   headline: 'Building resilient infrastructure, hardened systems, and practical automation.',
   intro:
     'I design, harden, and automate home lab infrastructure and data workflows—focusing on zero-trust networking, verifiable backups, and deterministic Python tooling. Targeting junior Network Engineering, Cybersecurity, and applied AI roles.',
-  location: 'North Carolina, US',
+  location: 'Charlotte, NC',
   links: {
     github: 'https://github.com/h00d-rat',
     email: 'hi@tuckers.place', // iCloud+ Custom Email Domain (SPF + DKIM + DMARC p=reject)

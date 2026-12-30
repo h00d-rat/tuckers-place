@@ -6,7 +6,7 @@ import { LAB_NODES, SITE } from '../data/site';
 const principles = [
   {
     title: 'Zero Public Attack Surface',
-    body: 'No router port forwarding, no public management consoles, and no vendor relays (QuickConnect disabled). Remote access flows strictly through Tailscale WireGuard with tag-based ACLs and automatic TLS.',
+    body: 'Ubiquiti UniFi VLANs isolate IoT traffic on the LAN, with no router port forwarding, no public management consoles, and QuickConnect disabled. Remote access flows strictly through Tailscale WireGuard with tag-based ACLs and automatic TLS.',
   },
   {
     title: 'Separation of Compute & Backups',

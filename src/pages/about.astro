@@ -19,19 +19,26 @@ import { SITE } from '../data/site';
 
   <div class="prose" style="margin-top: 1.75rem;">
     <p>
-      I’m <strong>{SITE.name}</strong>, based in {SITE.location}. I learn best by designing, breaking, and hardening real systems—whether that means isolating a LUKS-encrypted Proxmox VM behind Tailscale ACLs, writing parallel Python filesystem auditors to guarantee zero-conflict NAS migrations, or building deterministic offline audit pipelines.
+      I’m <strong>{SITE.name}</strong>, an IT and systems generalist based in {SITE.location}. I’m returning to full-time tech with 5+ years of earlier enterprise ERP and data support experience, 10 years running small-business operations, and a hands-on home lab focused on networking, security hardening, and Python automation.
     </p>
+
+    <h2>Background &amp; Education</h2>
+    <ul>
+      <li><strong>Enterprise IT &amp; Data Experience (5+ years):</strong> Supported a SCO Unix ERP system for 1,100+ users, wrote SQL Server queries, validated ERP-to-warehouse migrations, and investigated cross-system data sync and access issues across Wells Fargo, Mood Media / Muzak LLC, and OmniSolv.</li>
+      <li><strong>UNC Charlotte — B.S.B.A. in Management Information Systems</strong> (<em>Cum Laude</em>, May 2008).</li>
+      <li><strong>Central Piedmont Community College — IT &amp; Cybersecurity Track</strong> (<em>In Progress, Target June 2027</em>): Coursework and exam prep covering CompTIA A+, Network+, Security+, CySA+, and Cisco CCNA.</li>
+    </ul>
 
     <h2>Roles I’m Targeting</h2>
     <ul>
-      <li><strong>Junior Network Engineer:</strong> Routing/switching fundamentals, private overlay networks (WireGuard/Tailscale), DNS/TLS, firewall policy design, virtualization, and infrastructure monitoring.</li>
+      <li><strong>Junior Network Engineer:</strong> Ubiquiti UniFi VLANs and routing/switching fundamentals, private overlay networks (WireGuard/Tailscale), DNS/TLS, firewall policy design, virtualization, and infrastructure monitoring.</li>
       <li><strong>Junior Cybersecurity / SOC / Infrastructure Security:</strong> Least-privilege system design, host &amp; container hardening, disk/backup encryption, immutable recovery workflows, and security documentation.</li>
       <li><strong>Junior AI / Automation Engineer:</strong> Python data pipelines, AI-assisted document extraction paired with deterministic verification, developer tooling, and workflow automation.</li>
     </ul>
 
     <h2>How This Site Works</h2>
     <p>
-      This portfolio is intentionally minimalist: written in <strong>Astro + Markdown</strong>, shipping zero framework JavaScript to the browser, and deployed to <strong>Cloudflare Workers Static Assets</strong> on <code>tuckers.place</code>. It is hardened at the edge with <strong>TLS 1.2+/1.3</strong>, <strong>HSTS</strong>, <strong>DNSSEC</strong>, a zero-third-party <strong>Content-Security-Policy</strong>, and aligned <strong>iCloud+</strong> email authentication enforced with <code>DMARC p=reject</code> — see the <a href="/projects/tuckers-place-security/">security architecture case study</a> for details.
+      This portfolio is intentionally minimalist: written in <strong>Astro + Markdown</strong>, shipping zero framework JavaScript to the browser, and deployed to <strong>Cloudflare Workers Static Assets</strong> on <code>tuckers.place</code>. It is hardened at the edge with <strong>TLS 1.2+/1.3</strong>, <strong>HSTS</strong>, <strong>DNSSEC</strong>, a canonical <code>www</code>-to-apex <code>301</code> redirect, a zero-third-party <strong>Content-Security-Policy</strong>, and aligned <strong>iCloud+</strong> email authentication enforced with <code>DMARC p=reject</code> — see the <a href="/projects/tuckers-place-security/">security architecture case study</a> for details.
     </p>
 
     <h2>Contact</h2>
